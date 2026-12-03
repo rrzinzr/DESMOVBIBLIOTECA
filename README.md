@@ -4,7 +4,7 @@
 ```
 cd api
 npm install
-npm start        # http://localhost:3000
+npm start       
 ```
 Teste rápido: `curl http://localhost:3000/livros`
 
