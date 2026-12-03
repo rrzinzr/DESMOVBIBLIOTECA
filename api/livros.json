@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "titulo": "Dom Casmurro",
+    "autor": "Machado de Assis",
+    "ano": 1899,
+    "disponivel": true
+  },
+  {
+    "id": 2,
+    "titulo": "O Cortiço",
+    "autor": "Aluísio Azevedo",
+    "ano": 1890,
+    "disponivel": true
+  },
+  {
+    "id": 3,
+    "titulo": "Capitães da Areia",
+    "autor": "Jorge Amado",
+    "ano": 1937,
+    "disponivel": false
+  },
+  {
+    "id": 4,
+    "titulo": "A bela e a fera",
+    "autor": "bela",
+    "ano": 1946,
+    "disponivel": true
+  }
+]
